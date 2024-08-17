@@ -6,3 +6,5 @@
   - https://developers.cloudflare.com/pages/framework-guides/nextjs/ssr/
 - satori - GitHub
   - https://github.com/vercel/satori
+- Open Graph (OG) Image Generation - Vercel Docs
+  - https://vercel.com/docs/functions/og-image-generation#open-graph-og-image-generation
